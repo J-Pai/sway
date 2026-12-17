@@ -138,22 +138,22 @@ label:focus {
     border: 2px solid #009163;
 }
 
-.not-power > #custom-quit {
+.not-power #custom-quit {
     color: #ffcf00;
     border: 2px solid #ffcf00;
 }
 
-.not-power > #custom-reboot {
+.not-power #custom-reboot {
     color: #ee6123;
     border: 2px solid #ee6123;
 }
 
-.not-power > #custom-power {
+.not-power #custom-power {
     color: #fa003f;
     border: 2px solid #fa003f;
 }
 
-.not-power > #custom-sleep {
+.not-power #custom-sleep {
     color: #9e9e9e;
     border: 2px solid #9e9e9e;
 }
